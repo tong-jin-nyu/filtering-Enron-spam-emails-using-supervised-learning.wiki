@@ -1,5 +1,5 @@
 # Welcome to the wiki page!
 
-# Project Name: 
+# Project Name
 
 the filtering-Enron-spam-emails-using-supervised-learning
